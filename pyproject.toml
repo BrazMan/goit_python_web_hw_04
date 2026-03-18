@@ -1,0 +1,15 @@
+[project]
+name = "goit-python-web-hw-04"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Nazar",email = "lolkolo519@gmail.com"}
+]
+requires-python = ">=3.13"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
